@@ -78,11 +78,15 @@ export default function Home() {
 
               <div className="space-y-6 max-w-md">
                 <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                  Frontend Developer crafting digital experiences at the
-                  intersection of
-                  <span className="text-foreground"> design</span>,
-                  <span className="text-foreground"> technology</span>, and
-                  <span className="text-foreground"> user experience</span>.
+                  Frontend Developer building modern web interfaces with a focus
+                  on
+                  <span className="text-foreground"> performance</span>,
+                  <span className="text-foreground"> usability</span>, and
+                  <span className="text-foreground">
+                    {" "}
+                    AI-enhanced user experiences
+                  </span>
+                  .
                 </p>
 
                 <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 text-sm text-muted-foreground">
@@ -118,8 +122,9 @@ export default function Home() {
                     "React",
                     "TypeScript",
                     "JavaScript",
-                    "Node.js",
-                    "Ant Design",
+                    "UI/UX",
+                    "AI-integrated Frontend",
+                    "Design Systems",
                   ].map((skill) => (
                     <span
                       key={skill}
@@ -176,15 +181,15 @@ export default function Home() {
               ].map((job, index) => (
                 <div
                   key={index}
-                  className="group grid lg:grid-cols-12 gap-4 sm:gap-8 py-6 sm:py-8 border-b border-border/50 hover:border-border transition-colors duration-500"
+                  className="group grid lg:grid-cols-15 gap-4 sm:gap-8 py-6 sm:py-8 border-b border-border/50 hover:border-border transition-colors duration-500"
                 >
-                  <div className="lg:col-span-2">
+                  <div className="lg:col-span-3">
                     <div className="text-xl sm:text-2xl font-light text-muted-foreground group-hover:text-foreground transition-colors duration-500">
                       {job.year}
                     </div>
                   </div>
 
-                  <div className="lg:col-span-6 space-y-3">
+                  <div className="lg:col-span-7 space-y-3">
                     <div>
                       <h3 className="text-lg sm:text-xl font-medium">
                         {job.role}
@@ -196,7 +201,7 @@ export default function Home() {
                     </p>
                   </div>
 
-                  <div className="lg:col-span-4 flex flex-wrap gap-2 lg:justify-end mt-2 lg:mt-0">
+                  <div className="lg:col-span-5 flex flex-wrap gap-2 lg:justify-end mt-2 lg:mt-0">
                     {job.tech.map((tech) => (
                       <span
                         key={tech}
@@ -303,8 +308,9 @@ export default function Home() {
 
               <div className="space-y-6">
                 <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
-                  Always interested in new opportunities, collaborations, and
-                  conversations about technology and design.
+                  I’m always open to new opportunities, meaningful
+                  collaborations, and conversations about frontend engineering,
+                  AI-powered products, and modern web technologies.
                 </p>
 
                 <div className="space-y-4">
@@ -340,14 +346,22 @@ export default function Home() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {[
-                  { name: "GitHub", handle: "@duykhanh2809", url: "#" },
+                  {
+                    name: "GitHub",
+                    handle: "@duykhanh2809",
+                    url: "https://github.com/duykhanh2809",
+                  },
                   { name: "v0.dev", handle: "@duykhanh2809", url: "#" },
                   {
-                    name: "HubSpot Community",
-                    handle: "@duykhanh2809",
-                    url: "#",
+                    name: "Phone",
+                    handle: "0397511282",
+                    url: "tel:0397511282",
                   },
-                  { name: "LinkedIn", handle: "duykhanh2809", url: "#" },
+                  {
+                    name: "LinkedIn",
+                    handle: "Khanh Nguyen",
+                    url: "https://www.linkedin.com/in/khanh-nguyenduy09/",
+                  },
                 ].map((social) => (
                   <Link
                     key={social.name}
